@@ -142,18 +142,83 @@ window.RELATIONSHIP_DATA = {
     }
   ],
   "edges": [
-    { "from": "b-confess", "to": "p-love", "label": "главная линия года", "strong": true },
-    { "from": "b-confess", "to": "b-class", "label": "школа", "strong": false },
-    { "from": "b-confess", "to": "p-khm", "label": "доверие", "strong": false },
-    { "from": "b-class", "to": "p-khm", "label": "будни", "strong": false },
-    { "from": "p-volley", "to": "b-beach", "label": "волейбол", "strong": false },
-    { "from": "p-nft", "to": "p-perfume", "label": "подарки", "strong": false },
-    { "from": "p-nft", "to": "b-card", "label": "подарки", "strong": false },
-    { "from": "p-perfume", "to": "b-card", "label": "подарки", "strong": false },
-    { "from": "b-card", "to": "p-newyear", "label": "Новый год", "strong": false },
-    { "from": "p-newyear", "to": "b-class", "label": "начало года", "strong": false },
-    { "from": "b-cook", "to": "b-beach", "label": "первые впечатления", "strong": false },
-    { "from": "b-cook", "to": "b-class", "label": "уютные будни", "strong": false },
-    { "from": "p-love", "to": "b-card", "label": "слова, которые хочется хранить", "strong": false }
+    {
+      "from": "b-confess",
+      "to": "p-love",
+      "label": "главная линия года",
+      "strong": true
+    },
+    {
+      "from": "b-confess",
+      "to": "b-class",
+      "label": "школа",
+      "strong": false
+    },
+    {
+      "from": "b-confess",
+      "to": "p-khm",
+      "label": "доверие",
+      "strong": false
+    },
+    {
+      "from": "b-class",
+      "to": "p-khm",
+      "label": "будни",
+      "strong": false
+    },
+    {
+      "from": "p-volley",
+      "to": "b-beach",
+      "label": "волейбол",
+      "strong": false
+    },
+    {
+      "from": "p-nft",
+      "to": "p-perfume",
+      "label": "подарки",
+      "strong": false
+    },
+    {
+      "from": "p-nft",
+      "to": "b-card",
+      "label": "подарки",
+      "strong": false
+    },
+    {
+      "from": "p-perfume",
+      "to": "b-card",
+      "label": "подарки",
+      "strong": false
+    },
+    {
+      "from": "b-card",
+      "to": "p-newyear",
+      "label": "Новый год",
+      "strong": false
+    },
+    {
+      "from": "p-newyear",
+      "to": "b-class",
+      "label": "начало года",
+      "strong": false
+    },
+    {
+      "from": "b-cook",
+      "to": "b-beach",
+      "label": "первые впечатления",
+      "strong": false
+    },
+    {
+      "from": "b-cook",
+      "to": "b-class",
+      "label": "уютные будни",
+      "strong": false
+    },
+    {
+      "from": "p-love",
+      "to": "b-card",
+      "label": "слова, которые хочется хранить",
+      "strong": false
+    }
   ]
 };
