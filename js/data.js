@@ -67,7 +67,7 @@ window.RELATIONSHIP_DATA = {
       "category": "first",
       "heart": false,
       "dateLabel": "",
-      "description": "Первые разговоры о кхм. Та самая тема, к которой мы подбирались с неловкой улыбкой и любопытством. Без лишних подробностей — она поймёт.",
+      "description": "Первые разговоры о кхм. Та самая тема, к которой мы подбирались с неловкой улыбкой и любопытством.",
       "photos": []
     },
     {
@@ -155,18 +155,6 @@ window.RELATIONSHIP_DATA = {
       "strong": false
     },
     {
-      "from": "b-confess",
-      "to": "p-khm",
-      "label": "доверие",
-      "strong": false
-    },
-    {
-      "from": "b-class",
-      "to": "p-khm",
-      "label": "будни",
-      "strong": false
-    },
-    {
       "from": "p-volley",
       "to": "b-beach",
       "label": "волейбол",
@@ -218,6 +206,18 @@ window.RELATIONSHIP_DATA = {
       "from": "p-love",
       "to": "b-card",
       "label": "слова, которые хочется хранить",
+      "strong": false
+    },
+    {
+      "from": "p-khm",
+      "to": "b-confess",
+      "label": "доверие",
+      "strong": false
+    },
+    {
+      "from": "p-khm",
+      "to": "b-class",
+      "label": "будни",
       "strong": false
     }
   ]
